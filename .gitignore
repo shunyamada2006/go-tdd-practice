@@ -1,0 +1,22 @@
+# Goのビルド成果物
+/bin/
+*.exe
+*.test
+__debug_bin*
+
+# テストカバレッジ
+coverage.out
+coverage.html
+
+# エディタの個人設定
+.vscode/
+.idea/
+
+# 環境変数
+.env
+.env.*
+!.env.example
+
+# OS固有のファイル
+.DS_Store
+Thumbs.db
